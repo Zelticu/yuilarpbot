@@ -43,3 +43,6 @@ absolutely, if you believe you or a friend have been misunderstood, or have any 
 });
 
 client.login(process.env.DISCORD_TOKEN);
+require('http').createServer((req, res) => {
+  res.end('Bot is running');
+}).listen(process.env.PORT || 3000);
