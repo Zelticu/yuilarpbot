@@ -14,8 +14,8 @@ client.on('messageCreate', async message => {
 
   if (message.content === 'test1') {
     const embed = new EmbedBuilder()
-      .setTitle('faq')
-      .setColor('#2B2D31')
+      .setTitle('**faq**')
+      .setColor('#FFFFFF')
       .setDescription(`1. **what is larp hub?**
 larp hub is a community where you can express yourself, share your hobbies and make new friends! We offer a welcoming environment, exciting giveaways, daily minigames, exclusive roles, fun emotes, up-to-date media and trends, and so much more
 
